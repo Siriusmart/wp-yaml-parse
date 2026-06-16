@@ -1,0 +1,30 @@
+{
+    "name": "wp-yaml-parse",
+    "version": "0.1.0",
+    "description": "YAML parser for webpan",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/siriusmart/wp-yaml-parse.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "AGPL-3.0-only",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/siriusmart/wp-yaml-parse/issues"
+    },
+    "homepage": "https://github.com/siriusmart/wp-yaml-parse#readme",
+    "devDependencies": {
+        "@types/node": "^24.4.0"
+    },
+    "dependencies": {
+        "webpan": "*",
+        "yaml": "^2.9.0"
+    }
+}
